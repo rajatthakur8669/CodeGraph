@@ -1,25 +1,19 @@
 # CodeGraph
 
-**In development** · This repository contains the project design and roadmap. Application code will follow.
+**Completed** · This repository contains project documentation. The application source code is unpublished.
 
-## Following a submission
+CodeGraph lets learners revisit a programming problem and compare the results of earlier attempts, even when they switch languages.
 
-A learner tries a programming problem in two languages. CodeGraph is designed to keep each submission and its evaluation separate so the learner can compare outcomes and revisit previous attempts.
+## How it works
 
-## Proposed design
+- The REST API stores problems, submissions and evaluations separately. Each submission records its problem and programming language.
+- An evaluation belongs to a specific attempt, so a new submission keeps the earlier result intact.
+- Learners can review their attempts for a problem and compare the outcomes across languages.
 
-The API records a problem, a submission and its language. A separate evaluation service would return the outcome. The API keeps a history of results for each learner and problem.
+## Example
 
-**Planned stack** — Java, Spring Boot, REST APIs and MySQL.
+A learner submits one solution in Java and another in Python. If the second evaluation finishes first, each result still appears beside the solution it belongs to.
 
-## Roadmap
+**Technology** — Java, Spring Boot, REST APIs and MySQL.
 
-- [ ] Model problems, submissions, languages and evaluation results.
-- [ ] Add endpoints to submit an attempt and check its status.
-- [ ] Use a mock evaluator to test queued, completed and failed states before integrating a runner.
-
-## Acceptance test
-
-Submit two attempts for the same problem. Return evaluation results in reverse order and check that each result stays attached to the correct attempt.
-
-[Rajat Thakur · Portfolio](https://rajatthakur8669.github.io/)
+[View the project on Rajat Thakur’s portfolio](https://rajatthakur8669.github.io/#codegraph)
